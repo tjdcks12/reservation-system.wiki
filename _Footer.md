@@ -1,1 +1,1 @@
-footer
+Created by KangSungChan, KimSejun, SongJinYoung.
