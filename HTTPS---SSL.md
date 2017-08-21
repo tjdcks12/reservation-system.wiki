@@ -110,7 +110,9 @@ https://url….
  C1 = {B1, S, KeyD}                                               
 
 // B1을 해시 함수에 입력하여 지문 H1을 얻음  
+
 // 지문 H1을 개인키 KeyE로 암호화하여 서명 S를 얻음  
+
 // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
 
 > 사용자 PC업데이트 과정
@@ -222,10 +224,8 @@ C2 => B2, S2, FKeyD;                           
 - 만약 세션키가 유출된다 해도 이미 세션이 종료된 후에는 다른 세션키를 만들어 사용하기 때문에 보안 유지 가능 
 
 <hr/>
-###참고 자료
-
-[생활코딩 HTTPS SSL](https://opentutorials.org/course/228/4894)
-
-[네이버D2 전자서명](http://d2.naver.com/helloworld/744920)
+###참고 자료<br>
+[생활코딩 HTTPS SSL] (https://opentutorials.org/course/228/4894)
+[네이버D2 전자서명] (http://d2.naver.com/helloworld/744920)
 
 
