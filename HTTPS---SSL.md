@@ -238,7 +238,6 @@ https://url….
 [네이버D2 전자서명] <http://d2.naver.com/helloworld/744920/>
 
 
-Link: [Google][googlelink]
 [googlelink]: https://google.com "Go google"
 
 
