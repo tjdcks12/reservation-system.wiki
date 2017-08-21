@@ -31,9 +31,10 @@ CORS는 요청을 받은 웹서버가 허락하면 크로스도메인이라도 A
 ### 의문점
 * CORS를 이용한 CSRF 공격에 대한 보안 방법으로 Access-Control-Allow-Origin : * 을 사용하지 않아야한다. Access-Control-Allow-Credential : true 패턴을 사용하지 말아야 한다. 라는 인터넷 자료를 보았는데, 
 <br><br>
-XSS를 통한 악성 스크립트가 작성될수 있다는 전제에서 이미 사용자의 쿠키정보 저러한 예방법은 무의미 한 것이 아닌가 하는 생각이 들었다.
+XSS를 통한 악성 스크립트가 작성될수 있다는 전제에서 저러한 예방법은 무의미 한 것이 아닌가 하는 생각이 들었다.
 <br><br>
-foo.com에 XSS에 의해 악성 스크립트가 실행되는 순간, other.com에는 Access-Control-Allow-Origin : foo.com 이런식으로 되어있을 텐데, 이걸 *을 이용하지 않는다. 라는것이 대응책이 될수 있을까?
+위의 이미지를 예로들어서, 
+foo.com에 XSS에 의해 악성 스크립트가 실행되었다고 했을때, other.com에는 Access-Control-Allow-Origin : foo.com 이 등록되었을텐데, 이 시점에서 other.com은 공격자의 요청인지 희생자의 요청인지 구분할 방법은 없을텐데..?
 
 
 <br><br><br>
