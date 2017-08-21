@@ -62,13 +62,13 @@ IETF - ssl을 TLS로 이름이 바꾸어 사용, TLS1.0은 SSL 3.0을 계승
 	- 서버 측 공개키 : 공개키 내용, 공개키의 암호화 방법 
 	- 인증서정보- 기관, 유효기간, 사용 도메인, 발급자, 암호화 방식 등 ssl프로토콜 정보 포함
 
-![Alt text] (https://raw.githubusercontent.com/tjdcks12/reservation-system/master/resources/img/%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%B3%E1%86%BC%E1%84%87%E1%85%A1%E1%86%AE%E1%84%8C%E1%85%B5%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%ABca.png)
+![Alt text](https://raw.githubusercontent.com/tjdcks12/reservation-system/master/resources/img/%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%B3%E1%86%BC%E1%84%87%E1%85%A1%E1%86%AE%E1%84%8C%E1%85%B5%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%ABca.png)
 
 https://url…. 
 서버가 클라이언트에게  ssl인증서를 전송  
 
  ex)  ￼
-![Alt text] (https://raw.githubusercontent.com/tjdcks12/reservation-system/master/resources/img/rootca.png)
+![Alt text](https://raw.githubusercontent.com/tjdcks12/reservation-system/master/resources/img/rootca.png)
 
 - accounts.google.com에서 사용하는 인증서이며 ca인 google Internet Authority에 인증을 받았고 google internet Authority는 root Certificate인 GeoTrust에 인증을 받았다라는 의미
 
@@ -99,7 +99,7 @@ https://url….
 	- 파일을 다운 받으면 파일에 포함된 서명을 추출 
 	- 서명을 복호화키[공개키]로 복호화한 값과 다운받은 바이너리 값을 해시함수를 통해 얻은 값 비교  
 
-![Alt text] (https://raw.githubusercontent.com/tjdcks12/reservation-system/master/resources/img/%E1%84%92%E1%85%A2%E1%84%89%E1%85%B5%E1%84%8B%E1%85%AA%E1%84%87%E1%85%B5%E1%84%83%E1%85%A2%E1%84%8E%E1%85%B5%E1%86%BC%E1%84%8F%E1%85%B5.png)
+![Alt text](https://raw.githubusercontent.com/tjdcks12/reservation-system/master/resources/img/%E1%84%92%E1%85%A2%E1%84%89%E1%85%B5%E1%84%8B%E1%85%AA%E1%84%87%E1%85%B5%E1%84%83%E1%85%A2%E1%84%8E%E1%85%B5%E1%86%BC%E1%84%8F%E1%85%B5.png)
   ￼
 > 네이버 코드사인 과정
 코드사인 : 프로그램인증 , 파일에 대한 발급자와 프로그램 인증을 확인
@@ -198,8 +198,8 @@ C2 => B2, S2, FKeyD;                           // 다�
 - 만약 세션키가 유출된다 해도 이미 세션이 종료된 후에는 다른 세션키를 만들어 사용하기 때문에 보안 유지 가능 
 
 <hr/>
-###참고 자료
-생활코딩 HTTPS SSL - https://opentutorials.org/course/228/4894
+###참고 자료<br>
+생활코딩 HTTPS SSL - https://opentutorials.org/course/228/4894<br>
 네이버D2 전자서명 - http://d2.naver.com/helloworld/744920
 
 
