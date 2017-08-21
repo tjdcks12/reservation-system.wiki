@@ -3,6 +3,6 @@ Web Security를 정리했습니다.
 
 
 1. [XSS](https://github.com/tjdcks12/reservation-system/wiki/XSS)
-  * [CSRF](https://github.com/tjdcks12/reservation-system/wiki/CSRF)
+	* [CSRF](https://github.com/tjdcks12/reservation-system/wiki/CSRF)
 2. [MITM Attack](https://github.com/tjdcks12/reservation-system/wiki/MITM-Attack)
 3. [HTTPS/SSL](https://github.com/tjdcks12/reservation-system/wiki/HTTPS---SSL)
