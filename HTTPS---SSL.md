@@ -100,12 +100,15 @@ https://url….
 	- 서명을 복호화키[공개키]로 복호화한 값과 다운받은 바이너리 값을 해시함수를 통해 얻은 값 비교  
 
 ![Alt text](https://raw.githubusercontent.com/tjdcks12/reservation-system/master/resources/img/%E1%84%92%E1%85%A2%E1%84%89%E1%85%B5%E1%84%8B%E1%85%AA%E1%84%87%E1%85%B5%E1%84%83%E1%85%A2%E1%84%8E%E1%85%B5%E1%86%BC%E1%84%8F%E1%85%B5.png)
-  ￼
-> 네이버 코드사인 과정
-코드사인 : 프로그램인증 , 파일에 대한 발급자와 프로그램 인증을 확인
-Hash(B1) => H1;                 
-// B1을 해시 함수에 입력하여 지문 H1을 얻음   Encrypt(KeyE, H1) => S;         
-// 지문 H1을 개인키 KeyE로 암호화하여 서명 S를 얻음   C1 = {B1, S, KeyD}              
+
+- 코드사인 : 프로그램인증 , 파일에 대한 발급자와 프로그램 인증을 확인
+
+### 네이버 코드사인 과정
+>
+Hash(B1) => H1;                                                     Encrypt(KeyE, H1) => S;                                         C1 = {B1, S, KeyD}                                               
+
+// B1을 해시 함수에 입력하여 지문 H1을 얻음  
+// 지문 H1을 개인키 KeyE로 암호화하여 서명 S를 얻음  
 // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
 
 > 사용자 PC업데이트 과정
@@ -219,6 +222,7 @@ C2 => B2, S2, FKeyD;                           
 <hr/>
 ###참고 자료<br>
 [생활코딩 HTTPS SSL] (https://opentutorials.org/course/228/4894)
+
 [네이버D2 전자서명] (http://d2.naver.com/helloworld/744920)
 
 
