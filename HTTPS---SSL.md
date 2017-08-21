@@ -127,11 +127,9 @@ https://url….
 <br>
 
 > 네이버의 코드사인 과정
-Hash(B1) => H1;     
-               
-Encrypt(KeyE, H1) => S; 
-           
-C1 = {B1, S, KeyD}                 
+>Hash(B1) => H1;
+>Encrypt(KeyE, H1) => S;
+>C1 = {B1, S, KeyD}
 
 해커의 변조
 C1 => B1, S, KeyD;              // 해커는 C1을 획득하여 B1, S, KeyD로 분리   B1 => B2;                       // B1을 B2로 변조   C2 = {B2, S, KeyD}              // B2, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C2 생성   C1 => C2                        // 해커는 네이버 배포 서버의 C1을 C2로 바꿔치기함 
