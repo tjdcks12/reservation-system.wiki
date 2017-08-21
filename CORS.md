@@ -13,6 +13,7 @@ SOP은 현재 브라우저에 보여지는 HTML을 내려준 웹 서버에게만
 CORS는 요청을 받은 웹서버가 허락하면 크로스도메인이라도 AJAX로 통신할 수 있다. 라는 정책이다. 
 <br><br>
 * CORS에서는 기존 XHR에 없던 Origin 헤더가 포함된다. Origin 헤더는 COR를 발생시킨 도메인의 정보를 포함하고, 해당 요청을 받은 다른 도메인 측에서 출처를 확인하기 위한 용도로 사용된다.
+![](https://github.com/tjdcks12/reservation-system/blob/master/resources/img/CORS%20ControlAllowOrigin%20%ED%97%A4%EB%8D%94.PNG)
 <br><br>
 * Access-Control-Allow-Origin 헤더
 	* COR를 발생시킨 브라우저 입장에서 보았을때 COR를 받는 도메인 측에서 전달된 응답의 허용여부는 응답에 포함된 AccessControlAllowOrigin 헤더값에 의존한다.
