@@ -115,19 +115,22 @@ Hash(B1) => H1;                 
 // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
 
 > 사용자 PC업데이트 과정
-> 
 C1 => B1, S, KeyD;                            
-// 다운로드 한 C1을 B1, S, KeyD로 분리   Decrypt(KeyD, S) => H1;                       
-// 서명 S를 공개키 KeyD로 복호화하여 지문 H1을 얻음   Hash(B1) => H1;                               
-// B1을 해시 함수에 입력하여 지문 H1을 얻음   Because H1 == H1, Execute C1 => Very Good!    
+ Decrypt(KeyD, S) => H1;                       
+ Hash(B1) => H1;                               
+ Because H1 == H1, Execute C1 => Very Good!    
+
 // 두 지문이 일치하는 것을 확인 
-
-
+// 다운로드 한 C1을 B1, S, KeyD로 분리  
+// 서명 S를 공개키 KeyD로 복호화하여 지문 H1을 얻음  
+// B1을 해시 함수에 입력하여 지문 H1을 얻음  
 <br>
 
 > 네이버의 코드사인 과정
-Hash(B1) => H1;                    
-Encrypt(KeyE, H1) => S;            
+Hash(B1) => H1;     
+               
+Encrypt(KeyE, H1) => S; 
+           
 C1 = {B1, S, KeyD}                 
 
 해커의 변조
@@ -135,20 +138,30 @@ C1 => B1, S, KeyD;              // 해커는 C1을 획득하여 B1,
 
 >사용자 PC 업데이트 과정
 C2 => B2, S, KeyD;                           
+
 Decrypt(KeyD, S) => H1;                      
+
 Hash(B2) => H2;                              
+
 Because H1 != H2, Ignore C2 => Very Good!    
+
 // 두 지문이 일치하지 않음을 확인 
 
 이 경우는 안전 but 해커가 키도 생성할 경우 
 
 > 해커의 변조 및 코드사인 과정
-C1 => B1, S, KeyD;                  
-// 해커는 C1을 획득하여 B1, S, KeyD로 분리   B1 => B2                            
-// B1을 B2로 변조   Hash(B2) => H2;                     
-// B2를 해시 함수에 입력하여 지문 H2를 얻음   Encrypt(FKeyE, H2) => S2;           
-// 지문 H2를 개인키 FKeyE로 암호화하여 서명 S2를 얻음   C2 = {B2, S2, FKeyD}                
-// B2, S2, 공개키 FKeyD를 묶어서 코드사인 바이너리 C2 생성   C1 => C2                            
+C1 => B1, S, KeyD;     
+              B1 => B2                            
+ Hash(B2) => H2;                     
+ Encrypt(FKeyE, H2) => S2;           
+ C2 = {B2, S2, FKeyD}                
+ C1 => C2                            
+
+// 해커는 C1을 획득하여 B1, S, KeyD로 분리  
+// B1을 B2로 변조  
+// B2를 해시 함수에 입력하여 지문 H2를 얻음  
+// 지문 H2를 개인키 FKeyE로 암호화하여 서명 S2를 얻음  
+// B2, S2, 공개키 FKeyD를 묶어서 코드사인 바이너리 C2 생성  
 // 해커는 네이버 배포 서버의 C1을 C2로 바꿔치기함 
 
 > 사용자 pc 업데이트 과정 
