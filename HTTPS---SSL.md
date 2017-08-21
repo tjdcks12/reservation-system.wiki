@@ -115,9 +115,9 @@ https://url….
 // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
 
 >사용자 PC업데이트 과정<br>
->C1 => B1, S, KeyD;<br>                         
->Decrypt(KeyD, S) => H1;<br>                     
->Hash(B1) => H1;<br>                 
+>C1 => B1, S, KeyD;<br>
+>Decrypt(KeyD, S) => H1;<br>
+>Hash(B1) => H1;<br>
 >Because H1 == H1, Execute C1 => Very Good!<br>
 
 // 두 지문이 일치하는 것을 확인 
