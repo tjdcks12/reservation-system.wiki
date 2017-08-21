@@ -129,34 +129,30 @@ https://url….
 > 네이버의 코드사인 과정<br>
 >Hash(B1) => H1;<br>
 >Encrypt(KeyE, H1) => S;<br>
->C1 = {B1, S, KeyD}<br>
+>C1 = {B1, S, KeyD};<br>
 
->해커의 변조
->C1 => B1, S, KeyD;
->// 해커는 C1을 획득하여 B1, S, KeyD로 분리
->B1 => B2;
->// B1을 B2로 변조
->C2 = {B2, S, KeyD}
->// B2, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C2 생성
->C1 => C2
->// 해커는 네이버 배포 서버의 C1을 C2로 바꿔치기함
+>해커의 변조<br>
+>C1 => B1, S, KeyD;<br>
+>B1 => B2;<br>
+>C2 = {B2, S, KeyD};<br>
+>C1 => C2;<br>
 
 >사용자 PC 업데이트 과정
->C2 => B2, S, KeyD;
->Decrypt(KeyD, S) => H1;
->Hash(B2) => H2;
->Because H1 != H2, Ignore C2 => Very Good!
+>C2 => B2, S, KeyD;<br>
+>Decrypt(KeyD, S) => H1;<br>
+>Hash(B2) => H2;<br>
+>Because H1 != H2, Ignore C2 => Very Good!<br>
 >// 두 지문이 일치하지 않음을 확인
 
 이 경우는 안전 but 해커가 키도 생성할 경우 
 
 > 해커의 변조 및 코드사인 과정
->C1 => B1, S, KeyD;
->B1 => B2;
->Hash(B2) => H2;
->Encrypt(FKeyE, H2) => S2;
->C2 = {B2, S2, FKeyD}
->C1 => C2
+>C1 => B1, S, KeyD;<br>
+>B1 => B2;<br>
+>Hash(B2) => H2;<br>
+>Encrypt(FKeyE, H2) => S2;<br>
+>C2 = {B2, S2, FKeyD};<br>
+>C1 => C2;<br>
 
 // 해커는 C1을 획득하여 B1, S, KeyD로 분리  
 // B1을 B2로 변조  
@@ -166,11 +162,10 @@ https://url….
 // 해커는 네이버 배포 서버의 C1을 C2로 바꿔치기함 
 
 > 사용자 pc 업데이트 과정
->C2 => B2, S2, FKeyD;
->// 다운로드한 C2를 B2, S2, FKeyD로 분리 >Decrypt(FKeyD, S2) => H2;
->// 서명 S2를 공개키 FKeyD로 복호화하여 지문 H2을 얻음 >Hash(B2) => H2;
->// B2를 해시 함수에 입력하여 지문 H2를 얻음 >Because H2 == H2, Execute C2 => Oh, my god!
->// 두 지문이 일치하는 것을 확인
+>C2 => B2, S2, FKeyD;<br>
+>Decrypt(FKeyD, S2) => H2;<br>
+>Hash(B2) => H2;<br>
+>Because H2 == H2, Execute C2 => Oh, my god!<br>
 >문제 발생
 
 - 공인인증서로 해결시
