@@ -103,37 +103,56 @@ https://url….
   ￼
 > 네이버 코드사인 과정
 코드사인 : 프로그램인증 , 파일에 대한 발급자와 프로그램 인증을 확인
-Hash(B1) => H1;                 // B1을 해시 함수에 입력하여 지문 H1을 얻음   Encrypt(KeyE, H1) => S;         // 지문 H1을 개인키 KeyE로 암호화하여 서명 S를 얻음   C1 = {B1, S, KeyD}              // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
+Hash(B1) => H1;                 
+// B1을 해시 함수에 입력하여 지문 H1을 얻음   Encrypt(KeyE, H1) => S;         
+// 지문 H1을 개인키 KeyE로 암호화하여 서명 S를 얻음   C1 = {B1, S, KeyD}              
+// B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
 
 > 사용자 PC업데이트 과정
-C1 => B1, S, KeyD;                            // 다운로드 한 C1을 B1, S, KeyD로 분리   Decrypt(KeyD, S) => H1;                       // 서명 S를 공개키 KeyD로 복호화하여 지문 H1을 얻음   Hash(B1) => H1;                               // B1을 해시 함수에 입력하여 지문 H1을 얻음   Because H1 == H1, Execute C1 => Very Good!    // 두 지문이 일치하는 것을 확인 
-
-
-
-
+C1 => B1, S, KeyD;                            
+// 다운로드 한 C1을 B1, S, KeyD로 분리   Decrypt(KeyD, S) => H1;                       
+// 서명 S를 공개키 KeyD로 복호화하여 지문 H1을 얻음   Hash(B1) => H1;                               
+// B1을 해시 함수에 입력하여 지문 H1을 얻음   Because H1 == H1, Execute C1 => Very Good!    
+// 두 지문이 일치하는 것을 확인 
 
 
 <br>
 
 > 네이버의 코드사인 과정
-Hash(B1) => H1;                    // B1을 해시 함수에 입력하여 지문 H1을 얻음   Encrypt(KeyE, H1) => S;            // 지문 H1을 개인키 KeyE로 암호화하여 서명 S를 얻음   C1 = {B1, S, KeyD}                 // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성
+Hash(B1) => H1;                    
+Encrypt(KeyE, H1) => S;            
+C1 = {B1, S, KeyD}                 
 
 해커의 변조
 C1 => B1, S, KeyD;              // 해커는 C1을 획득하여 B1, S, KeyD로 분리   B1 => B2;                       // B1을 B2로 변조   C2 = {B2, S, KeyD}              // B2, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C2 생성   C1 => C2                        // 해커는 네이버 배포 서버의 C1을 C2로 바꿔치기함 
 
 >사용자 PC 업데이트 과정
-C2 => B2, S, KeyD;                           // 다운로드한 C2를 B2, S, KeyD로 분리   Decrypt(KeyD, S) => H1;                      // 서명 S를 공개키 KeyD로 복호화하여 지문 H1을 얻음   Hash(B2) => H2;                              // B2를 해시 함수에 입력하여 지문 H2를 얻음   Because H1 != H2, Ignore C2 => Very Good!    // 두 지문이 일치하지 않음을 확인 
+C2 => B2, S, KeyD;                           
+Decrypt(KeyD, S) => H1;                      
+Hash(B2) => H2;                              
+Because H1 != H2, Ignore C2 => Very Good!    
+// 두 지문이 일치하지 않음을 확인 
 
 이 경우는 안전 but 해커가 키도 생성할 경우 
 
 > 해커의 변조 및 코드사인 과정
-C1 => B1, S, KeyD;                  // 해커는 C1을 획득하여 B1, S, KeyD로 분리   B1 => B2                            // B1을 B2로 변조   Hash(B2) => H2;                     // B2를 해시 함수에 입력하여 지문 H2를 얻음   Encrypt(FKeyE, H2) => S2;           // 지문 H2를 개인키 FKeyE로 암호화하여 서명 S2를 얻음   C2 = {B2, S2, FKeyD}                // B2, S2, 공개키 FKeyD를 묶어서 코드사인 바이너리 C2 생성   C1 => C2                            // 해커는 네이버 배포 서버의 C1을 C2로 바꿔치기함 
+C1 => B1, S, KeyD;                  
+// 해커는 C1을 획득하여 B1, S, KeyD로 분리   B1 => B2                            
+// B1을 B2로 변조   Hash(B2) => H2;                     
+// B2를 해시 함수에 입력하여 지문 H2를 얻음   Encrypt(FKeyE, H2) => S2;           
+// 지문 H2를 개인키 FKeyE로 암호화하여 서명 S2를 얻음   C2 = {B2, S2, FKeyD}                
+// B2, S2, 공개키 FKeyD를 묶어서 코드사인 바이너리 C2 생성   C1 => C2                            
+// 해커는 네이버 배포 서버의 C1을 C2로 바꿔치기함 
 
 > 사용자 pc 업데이트 과정 
-C2 => B2, S2, FKeyD;                           // 다운로드한 C2를 B2, S2, FKeyD로 분리   Decrypt(FKeyD, S2) => H2;                      // 서명 S2를 공개키 FKeyD로 복호화하여 지문 H2을 얻음   Hash(B2) => H2;                                // B2를 해시 함수에 입력하여 지문 H2를 얻음   Because H2 == H2, Execute C2 => Oh, my god!    // 두 지문이 일치하는 것을 확인 
+C2 => B2, S2, FKeyD;                           
+// 다운로드한 C2를 B2, S2, FKeyD로 분리   Decrypt(FKeyD, S2) => H2;                      
+// 서명 S2를 공개키 FKeyD로 복호화하여 지문 H2을 얻음   Hash(B2) => H2;                                
+// B2를 해시 함수에 입력하여 지문 H2를 얻음   Because H2 == H2, Execute C2 => Oh, my god!    
+// 두 지문이 일치하는 것을 확인 
 문제 발생
 
-- 공인인증서로 해결
+- 공인인증서로 해결시
 	- 복호화키인 공개키를 파일 형태로 만들고 여러 정보가 추가 되며 제작자에 대한 정보가 추가 
 
 	- 인증서에 적힌 주체를 이용해 제작자 확인, 인증서에 기록된 서명을 공개키로 복호화 하고 지문을 얻어고 인증서에 기록된 정보들을 해시 함수에 입력하여 지문을 얻어내서 두 지문의 일치 여부를 확인한다. 
@@ -199,7 +218,7 @@ C2 => B2, S2, FKeyD;                           // 다�
 
 <hr/>
 ###참고 자료<br>
-생활코딩 HTTPS SSL - https://opentutorials.org/course/228/4894<br>
-네이버D2 전자서명 - http://d2.naver.com/helloworld/744920
+[생활코딩 HTTPS SSL] (https://opentutorials.org/course/228/4894)
+[네이버D2 전자서명] (http://d2.naver.com/helloworld/744920)
 
 
