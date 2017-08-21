@@ -234,8 +234,9 @@ https://url….
 
 <hr/>
 ###참고 자료<br>
-[생활코딩 HTTPS SSL] (https://opentutorials.org/course/228/4894)
-[네이버D2 전자서명] (http://d2.naver.com/helloworld/744920)
+[생활코딩 HTTPS SSL] (https://opentutorials.org/course/228/4894)<br>
+[네이버D2 전자서명] (http://d2.naver.com/helloworld/744920)<br>
+
 
 
 
