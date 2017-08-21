@@ -222,7 +222,8 @@ C2 => B2, S2, FKeyD;                           
 - 만약 세션키가 유출된다 해도 이미 세션이 종료된 후에는 다른 세션키를 만들어 사용하기 때문에 보안 유지 가능 
 
 <hr/>
-###참고 자료<br>
+###참고 자료
+
 [생활코딩 HTTPS SSL](https://opentutorials.org/course/228/4894)
 
 [네이버D2 전자서명](http://d2.naver.com/helloworld/744920)
