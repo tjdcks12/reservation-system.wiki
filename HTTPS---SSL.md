@@ -104,9 +104,9 @@ https://url….
 - 코드사인 : 프로그램인증 , 파일에 대한 발급자와 프로그램 인증을 확인
 
 > 네이버 코드사인 과정
-Hash(B1) => H1;                                                    
- Encrypt(KeyE, H1) => S;                                        
- C1 = {B1, S, KeyD}                                               
+>Hash(B1) => H1;                                                    
+>Encrypt(KeyE, H1) => S;                                        
+>C1 = {B1, S, KeyD}                                               
 
 // B1을 해시 함수에 입력하여 지문 H1을 얻음  
 
@@ -115,10 +115,10 @@ Hash(B1) => H1;                 
 // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
 
 > 사용자 PC업데이트 과정
-C1 => B1, S, KeyD;                            
- Decrypt(KeyD, S) => H1;                       
- Hash(B1) => H1;                               
- Because H1 == H1, Execute C1 => Very Good!    
+>C1 => B1, S, KeyD;                            
+>Decrypt(KeyD, S) => H1;                       
+>Hash(B1) => H1;                               
+>Because H1 == H1, Execute C1 => Very Good!    
 
 // 두 지문이 일치하는 것을 확인 
 // 다운로드 한 C1을 B1, S, KeyD로 분리  
@@ -240,5 +240,9 @@ C2 => B2, S2, FKeyD;                           
 ###참고 자료<br>
 [생활코딩 HTTPS SSL] (https://opentutorials.org/course/228/4894)
 [네이버D2 전자서명] (http://d2.naver.com/helloworld/744920)
+
+
+
+
 
 
