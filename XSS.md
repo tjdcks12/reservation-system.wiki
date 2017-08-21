@@ -8,12 +8,13 @@ XSS가 전체 사이트에 심어지게 될 경우, 모든 유저의 정보가 �
 
 이를 통해 사용자는 유저인 척을 하면서 사용자의 정보를 얻을 수 있다.
 
+## 스크립트의 종류
 
 1. Non Persistent Script - 공격자에게만 동작하는 스크립트를 의미한다.
 2. Persistent Script - 웹사이트 전체에서 동작할 수 있는 스크립트를 의미한다.
 
 
-Types of Defense
+## Types of Defense
 
 1. Inbound
 	* 서버와 자기 자신을 방어
