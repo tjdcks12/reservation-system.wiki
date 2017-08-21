@@ -233,17 +233,12 @@ https://url….
 - 만약 세션키가 유출된다 해도 이미 세션이 종료된 후에는 다른 세션키를 만들어 사용하기 때문에 보안 유지 가능 
 
 <hr/>
-###참고 자료<br>
+### 참고 자료<br>
 
-[생활코딩 HTTPS SSL](https://opentutorials.org/course/228/4894)
+[생활코딩 HTTPS SSL] https://opentutorials.org/course/228/4894
 
-Link: [생활코딩][HTTPS SSL]
-[HTTPS SSL]: 
-Link: [naverD2][전자서명]
-[전자서명] http://d2.naver.com/helloworld/744920
+[naverD2 전자서명] http://d2.naver.com/helloworld/744920
 
-
-[googlelink]: https://google.com "Go google"
 
 
 
