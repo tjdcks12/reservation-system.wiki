@@ -1,16 +1,16 @@
 
-#MD5/SHA1/SHA256
+# MD5/SHA1/SHA256
 - 단방향 해시 알고리즘
 - 주로 메시지 인증, 무결성 체크에 사용
 
-##MD5
+## MD5
 - 입력: 512bit 블럭의 배수
 	- 무조건 패딩을 적용하며 결과는 512의 배수  
 - 출력: 128bit
 	- 결과로 얻은 word 4개를 이어 붙여 하나의 출력 생성 
 	- message digest
 
-##SHA
+## SHA
 - sha1
 	- 입력: 512bit 블럭의 배수 
 	- 출력: 160bit  
@@ -18,7 +18,7 @@
 	- 입력: 512bit 블럭의 배수
 	- 출력: 256, 512 등 
 
-###해시 함수를 이용한 암호화의 문제점
+### 해시 함수를 이용한 암호화의 문제점
 - Brute force attack
 	
 - Rainbow attack
@@ -30,7 +30,7 @@
 	- md5도 거의 불가능
 	- 개인이 만든 해시 함수는 preimage attack에 취약할 수 있다
 
-##해결법
+## 해결법
 - salt
 	- message digest시 문자열을 추가
 - Key Stretching
