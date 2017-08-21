@@ -235,9 +235,10 @@ https://url….
 <hr/>
 ###참고 자료<br>
 Link: [생활코딩][HTTPS SSL]
-[HTTPS SSL]: https://opentutorials.org/course/228/4894<br>
+[HTTPS SSL]: https://opentutorials.org/course/228/4894
 Link: [naverD2][전자서명]
-[전자서명] <http://d2.naver.com/helloworld/744920/>
+[전자서명] http://d2.naver.com/helloworld/744920
+
 
 [googlelink]: https://google.com "Go google"
 
