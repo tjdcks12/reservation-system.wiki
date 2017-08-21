@@ -103,9 +103,8 @@ https://url….
 
 - 코드사인 : 프로그램인증 , 파일에 대한 발급자와 프로그램 인증을 확인
 
-### 네이버 코드사인 과정
-
-> Hash(B1) => H1;                                                    
+> 네이버 코드사인 과정
+Hash(B1) => H1;                                                    
  Encrypt(KeyE, H1) => S;                                        
  C1 = {B1, S, KeyD}                                               
 
@@ -116,6 +115,7 @@ https://url….
 // B1, S, 공개키 KeyD를 묶어서 코드사인 바이너리 C1 생성 
 
 > 사용자 PC업데이트 과정
+> 
 C1 => B1, S, KeyD;                            
 // 다운로드 한 C1을 B1, S, KeyD로 분리   Decrypt(KeyD, S) => H1;                       
 // 서명 S를 공개키 KeyD로 복호화하여 지문 H1을 얻음   Hash(B1) => H1;                               
