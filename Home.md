@@ -11,3 +11,4 @@ Web Security를 정리했습니다.
 	* [Password specific hashing algorithm](https://github.com/tjdcks12/reservation-system/wiki/Password-specific-hashing-algorithm)
 5. [Clickjacking](https://github.com/tjdcks12/reservation-system/wiki/Clickjacking)
 6. [Phishing & Pharming](https://github.com/tjdcks12/reservation-system/wiki/Phishing&Pharming)
+7. [MFA](https://github.com/tjdcks12/reservation-system/wiki/multi-factor-authentication-(MFA))
