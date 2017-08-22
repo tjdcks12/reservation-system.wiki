@@ -17,3 +17,10 @@
 
 ### 예방법
 * 의심스러운 사이트나 불법 사이트에서 자료를 다운받지 않거나, 의심스러운 메일이나 SMS를 열지 않음.
+
+### 의문점
+* '악성코드'를 감염시킨다는 의미가 이용자 pc의 DNS테이블을 변경하는 코드를 심는다는 것인지?
+
+<br><br>
+### 참고영상
+[PharmingAttack Youtube](https://www.youtube.com/watch?v=YiAr7SuXf7E&t=437s)
