@@ -1,7 +1,8 @@
 # A_Bicycle #
 
-### [네트워킹데이 발표 pdf 파일](https://github.com/tjdcks12/reservation-system/blob/master/study/%EB%B6%80%EC%BA%A0%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
+### [네트워킹데이 발표 pdf](https://github.com/tjdcks12/reservation-system/blob/master/study/%EB%B6%80%EC%BA%A0%20%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
 [pdf 첫번째 영상](https://youtu.be/9zP0dyWU9BM)
+<br>
 [pdf 두번째 영상](https://youtu.be/cUfD7kSeC8k)
 
 ---
